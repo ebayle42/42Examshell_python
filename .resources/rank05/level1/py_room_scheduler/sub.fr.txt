@@ -3,13 +3,16 @@ Expected files   : py_room_scheduler.py
 Forbidden        : Aucune
 --------------------------------------------------------------------------------
 
-Écris une fonction qui détermine le nombre minimal de salles de réunion nécessaires et attribue les créneaux sans chevauchement.
+Écris une fonction qui détermine le nombre minimum de salles de réunion nécessaires pour planifier une liste d'intervalles horaires sans chevauchement, et assigne les réunions aux salles.
 
-Chaque réunion est une liste [start_time, end_time].
+Chaque réunion est représentée par une liste de deux entiers [start_time, end_time].
 
 La fonction doit :
-- Renvoyer un dictionnaire avec "total_rooms" (nombre de salles) et "schedule" (créneaux attribués par salle).
-- Renvoyer {"total_rooms": 0, "schedule": []} si la liste est vide.
+- Trier les réunions par heure de début et les assigner séquentiellement aux salles disponibles.
+- Renvoyer un dictionnaire contenant :
+  - "rooms_needed" : le nombre entier de salles nécessaires.
+  - "room_assignments" : un dictionnaire associant chaque entier room_id (à partir de 0) à la liste des réunions planifiées (list[list[int]]) dans cette salle.
+- Si la liste d'entrée est vide, renvoyer {"rooms_needed": 0, "room_assignments": {}}.
 
 Prototype:
 
@@ -18,6 +21,6 @@ Prototype:
 Exemples:
 
     >>> py_room_scheduler([[0, 30], [5, 10], [15, 20]])
-    {"total_rooms": 2, "schedule": [[[0, 30]], [[5, 10], [15, 20]]]}
+    {"rooms_needed": 2, "room_assignments": {0: [[0, 30]], 1: [[5, 10], [15, 20]]}}
     >>> py_room_scheduler([])
-    {"total_rooms": 0, "schedule": []}
+    {"rooms_needed": 0, "room_assignments": {}}

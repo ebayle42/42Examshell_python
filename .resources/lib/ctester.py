@@ -119,7 +119,7 @@ class CTester:
         d = self.student_dir
         if not os.path.isdir(d):
             self.fail(f"folder not found: rendu/{self.exercise}/")
-        for f in [x.strip() for x in self.expected_files.split(",") if x.strip()]:
+        for f in self.expected_files.replace(",", " ").split():
             if "*" in f:
                 ext = f.replace("*", "")
                 if ext == ".c" and not any(x.endswith(".c") for x in os.listdir(d)):

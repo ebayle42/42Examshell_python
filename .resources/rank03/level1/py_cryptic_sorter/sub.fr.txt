@@ -19,6 +19,13 @@ Prototype:
 
     def cryptic_sorter(strings: list[str]) -> list[str]:
 
+The function should return the sorted list.
+
+Your function must handle:
+  - Empty strings and empty lists
+  - Mixed case strings (treat as lowercase for sorting)
+  - Special characters (ignore for vowel counting)
+
 Exemples:
 
     >>> cryptic_sorter(["apple","cat","banana","dog","elephant"])

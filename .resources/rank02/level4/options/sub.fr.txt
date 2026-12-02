@@ -1,0 +1,35 @@
+Assignment name  : options
+Expected files   : *.c *.h
+Allowed functions: write
+--------------------------------------------------------------------------------
+
+Ecrivez un programme qui prend un nombre indefini d'arguments pouvant etre
+consideres comme des options et affiche sur la sortie standard une
+representation de ces options sous forme de groupes d'octets suivis d'un retour
+a la ligne.
+
+Une option est un argument qui commence par un '-' et contient un ou plusieurs
+caracteres parmi : abcdefghijklmnopqrstuvwxyz
+
+Toutes les options sont stockees dans un seul int et chaque option represente
+un bit de cet int, dispose comme suit :
+
+00000000 00000000 00000000 00000000
+******zy xwvutsrq ponmlkji hgfedcba
+
+Lancer le programme sans arguments ou avec le drapeau '-h' active doit afficher
+l'utilisation sur la sortie standard, comme montre dans les exemples ci-dessous.
+
+Une option invalide doit afficher "Invalid Option" suivi d'un retour a la ligne.
+
+Examples :
+$>./options
+options: abcdefghijklmnopqrstuvwxyz
+$>./options -abc -ijk
+00000000 00000000 00000111 00000111
+$>./options -z
+00000010 00000000 00000000 00000000
+$>./options -abc -hijk
+options: abcdefghijklmnopqrstuvwxyz
+$>./options -%
+Invalid Option

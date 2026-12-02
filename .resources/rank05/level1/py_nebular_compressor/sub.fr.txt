@@ -1,0 +1,36 @@
+Assignment name  : py_nebular_compressor
+Expected files   : py_nebular_compressor.py
+Forbidden        : Aucune
+--------------------------------------------------------------------------------
+
+Écrivez une fonction qui compresse ou décompresse une chaîne de caractères par codage par plages (RLE).
+
+L'argument action doit être "compress" ou "decompress", et data est la chaîne à traiter :
+- Retourne "Error" si action n'est ni "compress" ni "decompress".
+- Retourne "" si data est une chaîne vide.
+- Lors de la compression, les caractères identiques consécutifs sont remplacés par le caractère suivi du nombre d'occurrences (sans le chiffre 1 s'il n'apparaît qu'une fois).
+- La compression regroupe au maximum 9 caractères par bloc (ex. : "aaaaaaaaaaaaa" devient "a9a4").
+- Lors de la décompression, réétendez les blocs compressés vers la chaîne d'origine.
+
+Prototype:
+
+    def py_nebular_compressor(action: str, data: str) -> str:
+
+Exemples:
+
+    >>> py_nebular_compressor("compress", "abc")
+    "abc"
+    >>> py_nebular_compressor("compress", "aabcccccaaa")
+    "a2bc5a3"
+    >>> py_nebular_compressor("compress", "aaaaaaaaaaaaa")
+    "a9a4"
+    >>> py_nebular_compressor("decompress", "a2bc5a3")
+    "aabcccccaaa"
+    >>> py_nebular_compressor("decompress", "a9a4")
+    "aaaaaaaaaaaaa"
+    >>> py_nebular_compressor("compress", "")
+    ""
+    >>> py_nebular_compressor("decompress", "")
+    ""
+    >>> py_nebular_compressor("invalid", "abc")
+    "Error"

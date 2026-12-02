@@ -95,7 +95,7 @@ prepare_rendu() {  # $1 = subject dir ; creates rendu/<subject>/ with the expect
     local name f
     name="$(basename "$1")"
     mkdir -p "$RENDU_DIR/$name"
-    expected_file "$1" | tr ',' '\n' | while read -r f; do
+    expected_file "$1" | tr ', \t' '\n\n\n' | while read -r f; do
         case "$f" in
             "") continue ;;
             "*.c") f="$name.c" ;;

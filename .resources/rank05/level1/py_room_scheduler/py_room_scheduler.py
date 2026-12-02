@@ -5,7 +5,7 @@ from typing import Any
 
 def py_room_scheduler(meetings: list[list[int]]) -> dict[str, Any]:
     if not meetings:
-        return {"total_rooms": 0, "schedule": []}
+        return {"rooms_needed": 0, "room_assignments": {}}
     rooms = []
     for start, end in sorted(meetings, key=lambda m: (m[0], m[1])):
         for room in rooms:
@@ -14,4 +14,4 @@ def py_room_scheduler(meetings: list[list[int]]) -> dict[str, Any]:
                 break
         else:
             rooms.append([[start, end]])
-    return {"total_rooms": len(rooms), "schedule": rooms}
+    return {"rooms_needed": len(rooms), "room_assignments": {i: room for i, room in enumerate(rooms)}}

@@ -7,7 +7,7 @@
 42_examshell_python, because training for the exam is easier when someone checks your code every time you type `test`
 
 An interactive practice shell for the 42 exams: Rank 02 in C and the new curriculum Python
-exams (Rank 03 to Rank 06), 94 subjects in total, each one with a reference solution and an
+exams (Rank 03 to Rank 06), 96 subjects in total, each one with a reference solution and an
 automatic tester. It works like [terminal-42s/42_examshell](https://github.com/terminal-42s/42_examshell),
 with the subjects published on [42exam.net](https://42exam.net/)
 
@@ -46,7 +46,7 @@ make        # launches the exam shell
 bash exam.sh # same thing
 ```
 ```sh
-make test   # checks the 94 testers against their reference
+make test   # checks the 96 testers against their reference
 ```
 ```sh
 make clean  # removes the rendu folder
@@ -62,10 +62,10 @@ Menu:
 
 ```
 📖 1. Commands
-⚙️  2. Exam Rank 02 (C)  (57 subjects, 4 levels)
+⚙️  2. Exam Rank 02 (C)  (58 subjects, 4 levels)
 🐍 3. Exam Rank 03 (Python)  (14 subjects, 6 levels)
 🐍 4. Exam Rank 04 (Python)  (7 subjects, 4 levels)
-🐍 5. Exam Rank 05 (Python)  (7 subjects, 3 levels)
+🐍 5. Exam Rank 05 (Python)  (8 subjects, 3 levels)
 🐍 6. Exam Rank 06 (Python)  (9 subjects, 2 levels)
 📁 7. Open Rendu Folder
 🌐 8. Subject language: EN  (switch EN/FR)
@@ -119,17 +119,17 @@ Got:
 
 | Rank | Language | Levels | Subjects |
 |---|---|---|---|
-| 02 | C | 4 | 57 |
+| 02 | C | 4 | 58 |
 | 03 | Python | 6 | 14 |
 | 04 | Python | 4 | 7 |
-| 05 | Python | 3 | 7 |
+| 05 | Python | 3 | 8 |
 | 06 | Python | 2 | 9 |
 
 - Rank 02
   - level 1 : `first_word`, `fizzbuzz`, `ft_putstr`, `ft_strcpy`, `ft_strlen`, `ft_swap`, `repeat_alpha`, `rev_print`, `rot_13`, `rotone`, `search_and_replace`, `ulstr`
   - level 2 : `alpha_mirror`, `camel_to_snake`, `do_op`, `ft_atoi`, `ft_strcmp`, `ft_strcspn`, `ft_strdup`, `ft_strpbrk`, `ft_strrev`, `ft_strspn`, `inter`, `is_power_of_2`, `last_word`, `max`, `print_bits`, `reverse_bits`, `snake_to_camel`, `swap_bits`, `union`, `wdmatch`
   - level 3 : `add_prime_sum`, `epur_str`, `expand_str`, `ft_atoi_base`, `ft_list_size`, `ft_range`, `ft_rrange`, `hidenp`, `lcm`, `paramsum`, `pgcd`, `print_hex`, `rstr_capitalizer`, `str_capitalizer`, `tab_mult`
-  - level 4 : `flood_fill`, `fprime`, `ft_itoa`, `ft_list_foreach`, `ft_list_remove_if`, `ft_split`, `rev_wstr`, `rostring`, `sort_int_tab`, `sort_list`
+  - level 4 : `flood_fill`, `fprime`, `ft_itoa`, `ft_list_foreach`, `ft_list_remove_if`, `ft_split`, `options`, `rev_wstr`, `rostring`, `sort_int_tab`, `sort_list`
 - Rank 03
   - level 1 : `py_bracket_validator`, `py_cryptic_sorter`
   - level 2 : `py_echo_validator`, `py_mirror_matrix`
@@ -143,9 +143,9 @@ Got:
   - level 3 : `py_package_dependency_resolver`, `py_palindrome_partitioner`
   - level 4 : `py_sliding_window_maximum`
 - Rank 05
-  - level 1 : `py_compress_decompress`, `py_room_scheduler`, `py_spiral_matrix`
-  - level 2 : `py_graph_cycle_detector`, `py_island_matrix_counter`
-  - level 3 : `py_prism_detector`, `py_word_ladder`
+  - level 1 : `py_compress_decompress`, `py_graph_cycle_detector`, `py_nebular_compressor`, `py_room_scheduler`
+  - level 2 : `py_island_matrix_counter`, `py_prism_detector`
+  - level 3 : `py_spiral_matrix`, `py_word_ladder`
 - Rank 06
   - level 1 : `pack_strings`, `prefix_dictionary`, `redundant_link`, `task_order`, `trie_autocomplete`
   - level 2 : `bridge_finder`, `cache_keeper`, `min_heap`, `union_find_system`

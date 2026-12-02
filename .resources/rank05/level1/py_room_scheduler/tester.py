@@ -24,13 +24,15 @@ def checker(args, expected, got):
     if got == expected:
         return True
     meetings = args[0]
-    if not isinstance(got, dict) or set(got) != {"total_rooms", "schedule"}:
+    if not isinstance(got, dict) or set(got) != {"rooms_needed", "room_assignments"}:
         return False
-    rooms = got["schedule"]
-    if got["total_rooms"] != min_rooms(meetings) or len(rooms) != got["total_rooms"]:
+    assignments = got["room_assignments"]
+    if not isinstance(assignments, dict) or sorted(assignments) != list(range(len(assignments))):
+        return False
+    if got["rooms_needed"] != min_rooms(meetings) or len(assignments) != got["rooms_needed"]:
         return False
     used = []
-    for room in rooms:
+    for room in assignments.values():
         room = [list(m) for m in room]
         for a, b in zip(room, room[1:]):
             if a[0] > b[0] or a[1] > b[0]:
